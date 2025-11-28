@@ -1,0 +1,6 @@
+services:
+  congestiontax.api:
+    image: ${DOCKER_REGISTRY-}congestiontaxapi
+    build:
+      context: .
+      dockerfile: CongestionTax.Api/Dockerfile

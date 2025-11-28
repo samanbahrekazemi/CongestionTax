@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="CongestionTax.Api/CongestionTax.Api.csproj" />
+    <Project Path="CongestionTax.Application/CongestionTax.Application.csproj" Id="5a2d0c48-5e82-4437-8cda-725d26b4ea0e" />
+    <Project Path="CongestionTax.Core/CongestionTax.Core.csproj" Id="245b67f6-0e82-4bcf-9751-58356df748a9" />
+    <Project Path="CongestionTax.Infrastructure/CongestionTax.Infrastructure.csproj" Id="b283aea7-9f64-4f67-b2aa-88411ff50944" />
+  </Folder>
+</Solution>
